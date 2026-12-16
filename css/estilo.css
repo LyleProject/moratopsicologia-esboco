@@ -665,6 +665,11 @@ details[open] .mais::after { transform: translate(-50%, -50%) rotate(0deg); }
 }
 [data-tema="ano-novo"] .epoca-arte::after { background: radial-gradient(ellipse at 50% 62%, rgba(6, 16, 24, .6), rgba(6, 16, 24, 0) 68%); }
 [data-tema="ano-novo"] .botao-epoca { background: linear-gradient(100deg, #E3C277, #F7E7B6 50%, #DDB964); color: #1B2A33; }
+/* No celular, os fogos ficam no alto do painel e o texto embaixo, sobre o céu escuro */
+@media (max-width: 719px) {
+  [data-tema="ano-novo"] .epoca-painel { min-height: 38rem; place-items: end center; padding-top: 15rem; padding-bottom: 2.75rem; }
+  [data-tema="ano-novo"] .epoca-arte::after { background: linear-gradient(to bottom, rgba(7, 19, 27, 0) 16%, rgba(7, 19, 27, .6) 40%, rgba(7, 19, 27, .93) 58%); }
+}
 
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
